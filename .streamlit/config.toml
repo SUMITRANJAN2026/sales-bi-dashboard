@@ -1,0 +1,36 @@
+[server]
+maxUploadSize = 300
+address = "localhost"        # this computer only; remove to allow access from the network
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "viewer"
+showErrorDetails = "none"
+
+[theme]
+font = "'Segoe UI', system-ui, -apple-system, sans-serif"
+baseRadius = "8px"
+
+[theme.light]
+primaryColor = "#1b64be"
+backgroundColor = "#f3f4f6"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#191919"
+borderColor = "#dfe2e6"
+
+[theme.light.sidebar]
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f3f4f6"
+
+[theme.dark]
+primaryColor = "#338ced"
+backgroundColor = "#0b0b0b"
+secondaryBackgroundColor = "#191919"
+textColor = "#efefef"
+borderColor = "#303030"
+
+[theme.dark.sidebar]
+backgroundColor = "#191919"
+secondaryBackgroundColor = "#262626"
